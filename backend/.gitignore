@@ -40,7 +40,5 @@ build/
 
 
 
-# Spring Boot configuration containing secrets
-**/application.yml
-**/application.yaml
-**/application.properties
+# Spring Boot production configuration
+/backend/src/main/resources/application.yml
