@@ -10,7 +10,8 @@ public class CorsConfig implements WebMvcConfigurer {
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
                 .allowedOrigins(
-                        "http://localhost:8081",
+                        "http://localhost:5500",
+                        "http://localhost:8080",
                         "https://tanstack-start-app.vortex-api.workers.dev",
                         "https://vortex-api.ashw.tech",
                         "https://api.ashw.tech"

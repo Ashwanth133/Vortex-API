@@ -22,6 +22,7 @@ public class User {
     private String name;
 
     @JsonIgnore
+    @Column(nullable = true)
     private String password;
 
     private int age;

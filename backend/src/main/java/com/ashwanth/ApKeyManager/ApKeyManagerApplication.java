@@ -11,5 +11,4 @@ public class ApKeyManagerApplication {
 		SpringApplication.run(ApKeyManagerApplication.class, args);
 	}
 
-
 }
