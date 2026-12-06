@@ -37,3 +37,10 @@ build/
 .env
 .env.*
 !.env.example
+
+
+
+# Spring Boot configuration containing secrets
+**/application.yml
+**/application.yaml
+**/application.properties
