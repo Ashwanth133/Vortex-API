@@ -1,6 +1,5 @@
 VortexAPI — API Key Manager
 A simple API key management platform that lets users generate and manage API keys to access fun facts and QR code generation services.
-🌐 Live App: https://vortex-api.ashw.tech
 
 Features
 
