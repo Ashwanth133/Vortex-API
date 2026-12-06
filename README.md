@@ -10,22 +10,6 @@ QR code generation API
 Rate limiting per API key
 
 
-API Usage
-Base URL: https://api.ashw.tech
-Get a Random Fact
-bashcurl -X GET 'https://api.ashw.tech/fact/random' \
-  -H 'x-api-key: your_api_key' \
-  -H 'Content-Type: application/json'
-Response:
-json{
-  "fact": "Octopuses have three hearts and blue blood."
-}
-
-Generate a QR Code
-bashcurl -X GET 'https://api.ashw.tech/generate-qr?text=https://google.com' \
-  -H 'x-api-key: your_api_key' \
-  -o qr-code.png
-
 Rate Limits
 LimitValueDaily requests (all endpoints)100 / dayFact API10 / minuteQR Code API5 / minute
 
